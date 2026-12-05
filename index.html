@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d2b">
+<title>CIVILIAN__SCP__1983 | Civil Engineering</title>
+<style>
+:root{--navy:#101d2b;--navy2:#172b3d;--gold:#f2b84b;--paper:#f4f6f8;--ink:#17212b;--muted:#667482;--white:#fff;--line:#dfe5ea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:rgba(16,29,43,.97);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff20}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;letter-spacing:1px;font-size:17px}.brand span{color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#e9eef3;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#101d2b 0%,#1c3850 68%,#264b60 100%);color:white;padding:78px 22px 88px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.wrap{max-width:1120px;margin:auto;position:relative;z-index:1}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.08;margin:14px 0;letter-spacing:-1.5px}h1 span{color:var(--gold)}.hero p{max-width:650px;color:#d5e0e8;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 19px;border-radius:8px;background:var(--gold);color:#17212b;font-weight:800;text-decoration:none;border:0;cursor:pointer}.btn.outline{background:transparent;color:white;border:1px solid #ffffff80}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-30px;position:relative;z-index:2}.stat{background:white;border-radius:12px;padding:19px;box-shadow:0 10px 30px #14233412}.stat strong{display:block;font-size:19px;color:var(--navy)}.stat small{color:var(--muted)}
+section{padding:65px 22px}.section-head{margin-bottom:25px}.section-head .eyebrow{color:#a56d0a}.section-head h2{font-size:32px;line-height:1.2;margin:7px 0;color:var(--navy)}.section-head p{color:var(--muted);max-width:680px;margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{background:white;border:1px solid var(--line);border-radius:13px;padding:23px}.feature .ico{font-size:27px}.feature h3{margin:9px 0 4px;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:14px}
+.submit-area{background:#e9eef2}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:0 8px 24px #172b3d08}.panel h3{margin:0 0 4px;color:var(--navy);font-size:21px}.hint{font-size:13px;color:var(--muted);margin:0 0 18px}
+label{display:block;font-weight:700;font-size:13px;margin:13px 0 6px}input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5dd;border-radius:8px;font:inherit;background:white;color:var(--ink)}textarea{min-height:112px;resize:vertical}input:focus,textarea:focus,select:focus{outline:2px solid #f2b84b80;border-color:#bd8422}
+input[type=file]{padding:10px;background:#f8fafb}input[type=checkbox]{width:auto}.check{display:flex;gap:9px;align-items:flex-start;font-weight:400;color:var(--muted);font-size:12px}.check input{margin-top:4px}
+button:disabled{opacity:.55;cursor:wait}.status{font-size:13px;margin-top:12px;min-height:22px;color:#17613c}.status.err{color:#a22b2b}
+.preview{font-size:12px;color:var(--muted);margin-top:6px}.notice{background:#fff7e6;border:1px solid #f3d99d;border-radius:9px;padding:12px 14px;color:#624a1b;font-size:13px;margin-top:15px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.blueprint{min-height:250px;border-radius:16px;background:linear-gradient(135deg,#13283b,#254c64);color:white;padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.blueprint:after{content:"";position:absolute;inset:15px;border:1px solid #ffffff30;border-radius:10px;pointer-events:none}.blueprint .big{font-size:42px;font-weight:900;color:var(--gold);line-height:1}.blueprint small{color:#d1dce5}
+footer{background:var(--navy);color:#d6e0e8;padding:30px 22px;text-align:center;font-size:13px}footer strong{color:white}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:13px}.stats,.features,.form-grid,.about{grid-template-columns:1fr}.hero{padding:60px 22px 70px}.stats{margin-top:15px}.stat{padding:14px}section{padding:48px 18px}.panel{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">CIVILIAN<span>__SCP__1983</span></div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#submit">Submit</a><a href="#guidelines">Guidelines</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Civil Engineering Department • SCP Naspur</div>
+  <h1>Build. Share.<br><span>Connect.</span></h1>
+  <p>A student space to share department moments, project photos, videos and feedback. Your ideas help our civil engineering community grow.</p>
+  <div class="actions"><a class="btn" href="#submit">Share your work</a><a class="btn outline" href="#about">Explore the site</a></div>
+</div></section>
+
+<div class="wrap stats">
+  <div class="stat"><strong>Student Voice</strong><small>Feedback and suggestions</small></div>
+  <div class="stat"><strong>Project Showcase</strong><small>Photos and video submissions</small></div>
+  <div class="stat"><strong>One Community</strong><small>Connect through civil engineering</small></div>
+</div>
+
+<section id="about"><div class="wrap about">
+  <div><div class="section-head"><div class="eyebrow">About this platform</div><h2>A place for every civil engineering student</h2><p>CIVILIAN__SCP__1983 is a student-submission website concept for sharing learning experiences, department activities, site-visit memories and creative work.</p></div>
+  <div class="features" style="grid-template-columns:1fr 1fr">
+    <div class="feature"><div class="ico">💬</div><h3>Feedback</h3><p>Share ideas and suggestions respectfully.</p></div>
+    <div class="feature"><div class="ico">📷</div><h3>Photos</h3><p>Send project and event photographs.</p></div>
+  </div></div>
+  <div class="blueprint"><small>DESIGN • CONSTRUCT • INSPIRE</small><div class="big">CIVIL<br>ENGINEERING</div><small>STUDENT COMMUNITY / SCP NASPUR</small></div>
+</div></section>
+
+<section class="submit-area" id="submit"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Get involved</div><h2>Send your feedback or media</h2><p>Fill in the form below. Please submit only content you have permission to share.</p></div>
+  <div class="form-grid">
+    <form class="panel" id="feedbackForm">
+      <h3>📝 Student feedback</h3><p class="hint">Suggestions, ideas, appreciation or concerns.</p>
+      <label for="fbName">Your name</label><input id="fbName" maxlength="80" required placeholder="Enter your name">
+      <label for="fbMobile">Mobile number</label><input id="fbMobile" type="tel" inputmode="numeric" pattern="[0-9+() -]{8,18}" maxlength="18" required placeholder="Your contact number">
+      <label for="fbType">Feedback type</label><select id="fbType"><option>Suggestion</option><option>Appreciation</option><option>Department activity</option><option>Other</option></select>
+      <label for="fbMessage">Your feedback</label><textarea id="fbMessage" maxlength="1500" required placeholder="Write your feedback..."></textarea>
+      <label class="check"><input id="fbConsent" type="checkbox" required><span>I agree to submit this feedback. I understand my mobile number is for the site administrator and will not be displayed publicly.</span></label>
+      <button class="btn" type="submit" id="fbButton">Submit feedback</button><div class="status" id="fbStatus" aria-live="polite"></div>
+    </form>
+
+    <form class="panel" id="mediaForm">
+      <h3>📸 Photo & video submission</h3><p class="hint">Upload project work, event photos or short videos.</p>
+      <label for="mediaName">Your name</label><input id="mediaName" maxlength="80" required placeholder="Enter your name">
+      <label for="mediaMobile">Mobile number</label><input id="mediaMobile" type="tel" inputmode="numeric" pattern="[0-9+() -]{8,18}" maxlength="18" required placeholder="Your contact number">
+      <label for="mediaType">Submission type</label><select id="mediaType"><option value="photo">Photo</option><option value="video">Video</option></select>
+      <label for="mediaFile">Choose file</label><input id="mediaFile" type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" required>
+      <div class="preview" id="fileInfo">Allowed: JPG, PNG, WEBP, MP4 or WEBM. Maximum 50 MB per file.</div>
+      <label for="mediaCaption">Caption / description</label><textarea id="mediaCaption" maxlength="500" placeholder="Describe your photo or video (optional)"></textarea>
+      <label class="check"><input id="mediaConsent" type="checkbox" required><span>I confirm this is my content or I have permission to share it, and people shown have agreed to its submission.</span></label>
+      <button class="btn" type="submit" id="mediaButton">Upload submission</button><div class="status" id="mediaStatus" aria-live="polite"></div>
+    </form>
+  </div>
+  <div class="notice"><strong>Privacy:</strong> Submissions are stored for the site administrator to review. Do not upload private documents, sensitive personal information, or anyone's photo/video without permission. Phone numbers are not shown in the public page.</div>
+</div></section>
+
+<section id="guidelines"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Community guidelines</div><h2>Share responsibly</h2></div>
+  <div class="features">
+    <div class="feature"><div class="ico">🎓</div><h3>Keep it relevant</h3><p>Share civil engineering learning, projects, college events and constructive feedback.</p></div>
+    <div class="feature"><div class="ico">🤝</div><h3>Respect privacy</h3><p>Get permission before sharing images or recordings of other people.</p></div>
+    <div class="feature"><div class="ico">🛡️</div><h3>Review before publishing</h3><p>Uploads are not automatically displayed publicly. An administrator should review them first.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><strong>CIVILIAN__SCP__1983</strong><br>Student community • Civil Engineering Department • SCP Naspur<br><span>Made for learning, sharing and building together.</span></footer>
+
+<script type="module">
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+// Add your Supabase project URL and anon/publishable key here after setup.
+// Do not put a service-role key in this website.
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+const configured = !SUPABASE_URL.startsWith("YOUR_") && !SUPABASE_ANON_KEY.startsWith("YOUR_");
+const supabase = configured ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+const $ = id => document.getElementById(id);
+function status(id, message, error=false){const el=$(id);el.textContent=message;el.className="status"+(error?" err":"");}
+function cleanPhone(s){return s.trim().replace(/\s+/g," ");}
+$("mediaType").addEventListener("change",()=>{
+  const video=$("mediaType").value==="video";
+  $("mediaFile").accept=video?"video/mp4,video/webm":"image/jpeg,image/png,image/webp";
+  $("mediaFile").value="";
+  $("fileInfo").textContent=video?"Allowed: MP4 or WEBM. Maximum 50 MB per file.":"Allowed: JPG, PNG or WEBP. Maximum 50 MB per file.";
+});
+$("mediaFile").addEventListener("change",()=>{
+ const f=$("mediaFile").files[0];
+ $("fileInfo").textContent=f?`${f.name} • ${(f.size/1024/1024).toFixed(2)} MB`:"Choose a file.";
+});
+$("feedbackForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(!configured){status("fbStatus","Website setup is not finished yet. Add the Supabase project details first.",true);return;}
+ const b=$("fbButton");b.disabled=true;status("fbStatus","Submitting...");
+ try{
+  const {error}=await supabase.from("feedback").insert({
+   student_name:$("fbName").value.trim(),mobile_number:cleanPhone($("fbMobile").value),
+   feedback_type:$("fbType").value,message:$("fbMessage").value.trim()
+  });
+  if(error) throw error;
+  $("feedbackForm").reset();status("fbStatus","Thank you! Your feedback was submitted for review.");
+ }catch(err){status("fbStatus","Could not submit. Please check your connection or contact the site administrator.",true);console.error(err);}
+ finally{b.disabled=false;}
+});
+$("mediaForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(!configured){status("mediaStatus","Website setup is not finished yet. Add the Supabase project details first.",true);return;}
+ const file=$("mediaFile").files[0];const kind=$("mediaType").value;
+ if(!file){status("mediaStatus","Please choose a file.",true);return;}
+ const allowed=kind==="photo"?["image/jpeg","image/png","image/webp"]:["video/mp4","video/webm"];
+ if(!allowed.includes(file.type)){status("mediaStatus","That file type is not allowed.",true);return;}
+ if(file.size>50*1024*1024){status("mediaStatus","File is larger than 50 MB. Please choose a smaller file.",true);return;}
+ const b=$("mediaButton");b.disabled=true;status("mediaStatus","Uploading... Please keep this page open.");
+ try{
+  const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+  const path=`${Date.now()}-${crypto.randomUUID()}-${safeName}`;
+  const {error:uploadError}=await supabase.storage.from("student-submissions").upload(path,file,{contentType:file.type,upsert:false});
+  if(uploadError) throw uploadError;
+  const {error:rowError}=await supabase.from("media_submissions").insert({
+   student_name:$("mediaName").value.trim(),mobile_number:cleanPhone($("mediaMobile").value),
+   media_type:kind,file_path:path,caption:$("mediaCaption").value.trim()
+  });
+  if(rowError){console.error(rowError);status("mediaStatus","File uploaded but its submission details could not be saved. Contact the administrator.",true);}
+  else{$("mediaForm").reset();$("fileInfo").textContent="Allowed: JPG, PNG, WEBP, MP4 or WEBM. Maximum 50 MB per file.";status("mediaStatus","Upload successful! Your file is saved for administrator review.");}
+ }catch(err){status("mediaStatus","Upload failed. Please try again or contact the administrator.",true);console.error(err);}
+ finally{b.disabled=false;}
+});
+</script>
+</body>
+</html>
